@@ -460,10 +460,10 @@ const CONFIG = {
     projectName: "Nakwol I Offshore Wind Farm — Weekly Management Dashboard",
     specsLine: "364.8 MW · 64 × 5.7 MW · Nakwol, South Korea · Owner: Nakwol Blueheart Co., Ltd. · EPC: Consortium of Hoban Blue Energy and CEEC-Korea · OE: Hanmi Global Co., Ltd.",
     phaseBadge: "Construction Phase",
-    weekBadge: "2nd Week of November 2026",
-    revBadge: "Rev. 2026-11-16",
-    reportWeekEnding: "2026-11-15",
-    dataCutoff: "2026-11-13",
+    weekBadge: "3rd Week of November 2026",
+    revBadge: "Rev. 2026-11-23",
+    reportWeekEnding: "2026-11-22",
+    dataCutoff: "2026-11-20",
     preparedBy: "Rattanawan M. / Thanawat V. / Lee Donghyun",
     reviewedBy: "Pollawat K.",
     approvedBy: "Paitool P."
@@ -472,52 +472,52 @@ const CONFIG = {
   thresholds: { amberFloor: -0.03 },
 
   kpi: {
-    overallPlanPct:   0.9959,
-    overallActualPct: 0.9940,
+    overallPlanPct:   0.9966,
+    overallActualPct: 0.9955,
     targetLabel: "Target COD Countdown",
     targetDate: "2026-12-31",
     targetDateLabel: "Target COD",
     openItemsLabel: "WTGs In Operation",
-    openItemsValue: "58 / 64",
-    openItemsSub: "64 installed · 58 in operation"
+    openItemsValue: "64 / 64",
+    openItemsSub: "64 installed · 64 in operation"
   },
 
   scurve: {
     weightsNote: "Weights per S-Curve, Overall (+BOP) blended basis: Engineering 9.75% · Procurement 19.5% · Construction 30% · BOP 40.75%. Chart, KPI tiles, and WP table all use this +BOP basis, sourced directly from the 'Overall (+BOP)' row of 0. S-Curve-Nakwol-20261030.xlsx (weekly series, one point picked per month-end; current-period point taken at the 30 Oct cut-off). Sep-26 remains closed at Plan 97.08% / Actual 97.48%; Oct-26 continues as the current-period point.",
     // labels and data arrays: Plan/Actual/Forecast as % values (0–100), actual=null for unreported
     labels:   ["Jan-25","Feb-25","Mar-25","Apr-25","May-25","Jun-25","Jul-25","Aug-25","Sep-25","Oct-25","Nov-25","Dec-25","Jan-26","Feb-26","Mar-26","Apr-26","May-26","Jun-26","Jul-26","Aug-26","Sep-26","Oct-26","Nov-26","Dec-26"],
-    planned:  [50.2,54.8,55.7,57.3,59.9,61.2,62.5,65.1,65.9,70.3,72.8,74.7,76.0,77.3,78.3,79.3,83.6,88.8,93.9,96.7,97.1,99.5,99.6,99.8],
-    actual:   [41.1,43.3,45.1,46.3,53.4,56.3,58.9,62.3,64.2,66.8,68.7,70.6,71.9,72.5,74.1,77.7,83.4,86.5,91.3,95.0,97.5,99.0,99.4,null],
-    forecast: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,99.4,99.8],
-    todayIndex: 22  // index of current reporting period (Nov-26), value taken at 13-Nov cutoff
+    planned:  [50.2,54.8,55.7,57.3,59.9,61.2,62.5,65.1,65.9,70.3,72.8,74.7,76.0,77.3,78.3,79.3,83.6,88.8,93.9,96.7,97.1,99.5,99.7,99.8],
+    actual:   [41.1,43.3,45.1,46.3,53.4,56.3,58.9,62.3,64.2,66.8,68.7,70.6,71.9,72.5,74.1,77.7,83.4,86.5,91.3,95.0,97.5,99.0,99.6,null],
+    forecast: [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,99.6,99.8],
+    todayIndex: 22  // index of current reporting period (Nov-26), value taken at 20-Nov cutoff
   },
 
   wpVariance: [
     { name: "Engineering",  weight: 0.0975, plan: 1.00,   actual: 1.00,   note: "100% complete — no outstanding engineering items" },
     { name: "Procurement",  weight: 0.195,  plan: 1.00,   actual: 1.00,   note: "100% complete — no outstanding procurement items" },
-    { name: "Construction", weight: 0.30,   plan: 0.9863, actual: 0.9863, note: "MP/SQ/SB 64/64 · TP 64/64 · KESCO(Sub) 64/64 · Tower/Nacelle/HB 64/64 · KESCO(Super) 59/64 · 58 in operation · 120SQ laying 39/39" },
-    { name: "BOP",          weight: 0.4075, plan: 1.0000, actual: 0.9953, note: "ICT/BOP systems — Network 99%, Ship Monitoring 100%, GIS Integrated Control 90%, Submarine Cable Monitoring 100%" }
+    { name: "Construction", weight: 0.30,   plan: 0.9886, actual: 0.9877, note: "MP/SQ/SB 64/64 · TP 64/64 · KESCO(Sub) 64/64 · Tower/Nacelle/HB 64/64 · KESCO(Super) 64/64 · 64 in operation · 120SQ laying 39/39" },
+    { name: "BOP",          weight: 0.4075, plan: 1.0000, actual: 0.9981, note: "ICT/BOP systems — Network 99%, Ship Monitoring 100%, GIS Integrated Control 90%, Submarine Cable Monitoring 100%" }
   ],
 
   attentionItems: [
-    "Overall progress (+BOP) is Amber but narrowing: 99.40% actual vs. 99.59% planned (−0.19% variance, from −0.21%; S-Curve cut-off 13 Nov) — actual +0.09 pt vs. plan +0.07 pt; Construction is on plan (98.63% vs. 98.63%) and BOP is 99.53% vs. 100% plan (−0.47%).",
-    "WTG in operation rose to 58/64 (+2: NW#6 and NW#44, both on 12 Nov). KESCO (Super) pre-use inspection reached 59/64 (the report's '59': 58 operating + NW#21 at 'KESCO Inspection'); the 5 turbines not yet inspected are NW#12, #14, #24, #25 and #34, all at Static Commissioning with M&E complete.",
-    "November month-to-date generation is 32,156,049 kWh through 15 Nov (58 active turbines, 5.85 m/s average wind) after October's record 40,979,173 kWh; all-time generation is 171.49M kWh.",
-    "Cable: all laying complete (11×800SQ, 20×400SQ, 39×120SQ) and burial is 100% on every line except 400SQ NW#40–NW#28 (98%); the report's headline Submarine Cable figure is 98.5% (96.2% last period) and Export Cable Line 1/Line 2 are both 100%.",
-    "ICT: Ship Monitoring (100%, RADAR/TOD integrated) and Submarine Cable Monitoring (100%) completed; Network 99% (TP#24 switch communication commissioning) and GIS Integrated Control 90% remain. November weather to date (1–15 Nov): 5 operable vs. 10 non-operable days; Fleet unchanged (Hansan 1: 44 units)."
+    "Milestone: all 64 of 64 WTGs are now in operation (+6 this period: NW#12, #14, #21, #24, #25 and #34, all on 17 Nov) and KESCO (Super) pre-use inspection is complete at 64/64.",
+    "Overall progress (+BOP) is Amber but narrowing: 99.55% actual vs. 99.66% planned (−0.11% variance, from −0.19%; S-Curve cut-off 20 Nov) — Construction 98.77% vs. 98.86% (−0.09%), BOP 99.81% vs. 100% plan (−0.19%).",
+    "November month-to-date generation is 43,431,601 kWh through 22 Nov (all 64 turbines active, 5.78 m/s average wind) — already above October's 40,979,173 kWh, making November the new record month; all-time generation is 182.77M kWh.",
+    "Cable: laying and burial are complete on all lines (11×800SQ, 20×400SQ, 39×120SQ and both 154kV export lines); the report's Submarine Cable figure is 100% (98.5% last period).",
+    "Remaining BOP/ICT items: Network 99% (TP#24 switch communication commissioning) and GIS Integrated Control 90% (Submarine Cable Monitoring data integration) — unchanged this period. November weather to date (1–22 Nov): 7 operable vs. 15 non-operable days; Fleet unchanged (Hansan 1: 44 units)."
   ],
 
   narrative: {
-    title: "Headline Narrative · 2nd Week of November 2026",
+    title: "Headline Narrative · 3rd Week of November 2026",
     paragraphs: [
-      "Overall project progress (+BOP blended) stands at 99.40% actual vs. 99.59% planned (−0.19% variance, Amber), slightly improved from −0.21%. Construction is on plan (98.63% vs. 98.63%) and BOP is at 99.53% vs. 100% plan.",
+      "Overall project progress (+BOP blended) stands at 99.55% actual vs. 99.66% planned (−0.11% variance, Amber), improved from −0.19%. Construction is at 98.77% vs. 98.86% plan (−0.09%) and BOP is at 99.81% vs. 100% plan.",
       "WTG Foundation, TP, KESCO foundation inspection, WTG pre-assembly and its KESCO inspection all remain 100% complete (64/64), and WTG installation remains complete at 64/64.",
-      "The 'WTG in operation' total rose to 58/64 (+2): NW#6 and NW#44 entered operation on 12 Nov. KESCO (Super) pre-use inspection reached 59/64 (the report's '59' figure): the 58 operating turbines plus NW#21 at 'KESCO Inspection'. The 5 not yet inspected are NW#12, #14, #24, #25 and #34, all with installation and M&E punchlists completed and at Static Commissioning.",
-      "Cable: laying is complete on all lines (11×800SQ, 20×400SQ, 39×120SQ). Burial is 100% on every line except 400SQ NW#40–NW#28 (98%), with Export Cable Line 1 and Line 2 both 100%; the report's headline Submarine Cable figure is 98.5%.",
-      "Generation: October closed at a record 40,979,173 kWh (52 exporting turbines, 6.18 m/s average wind). November month-to-date (through 15 Nov) is 32,156,049 kWh from 58 active turbines at 5.85 m/s average wind. All-time generation is 171,490,891 kWh. Marine conditions for November to date (1–15 Nov): 5 operable vs. 10 non-operable days.",
-      "ICT (BOP systems): Ship Monitoring (100%) and Submarine Cable Monitoring (100%) are now complete; Network 99% (TP#24 industrial switch communication commissioning) and GIS Integrated Control 90% (Submarine Cable Monitoring data integration) remain. Fleet unchanged (Hansan 1: 44 units). Priority for next period: convert the remaining 6 turbines to operation and complete KESCO (Super) inspection on the last 5."
+      "All 64 of 64 WTGs are now in operation (+6): NW#12, NW#14, NW#21, NW#24, NW#25 and NW#34 entered operation on 17 Nov. KESCO (Super) pre-use inspection is complete at 64/64 (the report's '64' figure).",
+      "Cable: laying and burial are complete on all lines — 11×800SQ, 20×400SQ and 39×120SQ — and Export Cable Line 1/Line 2 are 100%; the report's headline Submarine Cable figure is 100%.",
+      "Generation: November month-to-date (through 22 Nov) is 43,431,601 kWh from 64 active turbines at 5.78 m/s average wind, already exceeding October's 40,979,173 kWh (52 exporting turbines, 6.18 m/s) and making November the highest generation month to date. All-time generation is 182,766,443 kWh. Marine conditions for November to date (1–22 Nov): 7 operable vs. 15 non-operable days.",
+      "ICT (BOP systems): Management BLDG Control, Virtualization, Information Security, EMS-RTU, Submarine Cable Monitoring and Ship Monitoring are 100%; Network 99% (TP#24 industrial switch communication commissioning) and GIS Integrated Control 90% (Submarine Cable Monitoring data integration) remain. Fleet unchanged (Hansan 1: 44 units). Priority for next period: close out the remaining ICT items to reach 100% BOP."
     ],
-    source: "Source: Nakwol I 2nd Week of November 2026 Internal Report (period 9–15 Nov 2026, reported 16 Nov 2026) · S-Curve update dated 13 Nov 2026 · WTG Production Summary thru 15 Nov 2026."
+    source: "Source: Nakwol I 3rd Week of November 2026 Internal Report (period 16–22 Nov 2026, reported 23 Nov 2026) · S-Curve update dated 20 Nov 2026 · WTG Production Summary thru 22 Nov 2026."
   },
 
   weatherMeta: {
@@ -588,17 +588,17 @@ const CONFIG = {
 const FALLBACK = {
   "meta": {
     "reportTitle": "Nakwol I Offshore Wind Project",
-    "weekNumber": 20,
-    "weekLabel": "2nd Week of November 2026",
-    "reportDate": "2026-11-15",
+    "weekNumber": 21,
+    "weekLabel": "3rd Week of November 2026",
+    "reportDate": "2026-11-22",
     "updatedBy": "Project Team"
   },
   "kpis": {
-    "overallProgress": 99.4,
-    "plannedProgress": 99.59,
+    "overallProgress": 99.55,
+    "plannedProgress": 99.66,
     "wtgInstalled": 64,
     "wtgTotal": 64,
-    "wtgInOperation": 58,
+    "wtgInOperation": 64,
     "monopileTotal": 64,
     "tpInstalled": 64,
     "cableStringTotal": 11,
@@ -654,7 +654,7 @@ const FALLBACK = {
       96.7,
       97.08,
       99.46,
-      99.59,
+      99.66,
       99.83
     ],
     "actual": [
@@ -680,7 +680,7 @@ const FALLBACK = {
       94.96,
       97.48,
       99.04,
-      99.4,
+      99.55,
       null
     ],
     "forecast": [
@@ -706,7 +706,7 @@ const FALLBACK = {
       null,
       null,
       null,
-      99.4,
+      99.55,
       99.83
     ],
     "todayIndex": 22
@@ -723,20 +723,20 @@ const FALLBACK = {
     "9": "op",
     "10": "op",
     "11": "op",
-    "12": "comm",
+    "12": "op",
     "13": "op",
-    "14": "comm",
+    "14": "op",
     "15": "op",
     "16": "op",
     "17": "op",
     "18": "op",
     "19": "op",
     "20": "op",
-    "21": "kesco",
+    "21": "op",
     "22": "op",
     "23": "op",
-    "24": "comm",
-    "25": "comm",
+    "24": "op",
+    "25": "op",
     "26": "op",
     "27": "op",
     "28": "op",
@@ -745,7 +745,7 @@ const FALLBACK = {
     "31": "op",
     "32": "op",
     "33": "op",
-    "34": "comm",
+    "34": "op",
     "35": "op",
     "36": "op",
     "37": "op",
@@ -835,10 +835,16 @@ const FALLBACK = {
     "15": "2026-11-01",
     "27": "2026-11-01",
     "6": "2026-11-12",
-    "44": "2026-11-12"
+    "44": "2026-11-12",
+    "12": "2026-11-17",
+    "25": "2026-11-17",
+    "14": "2026-11-17",
+    "34": "2026-11-17",
+    "24": "2026-11-17",
+    "21": "2026-11-17"
   },
   "cableCategories": {
-    "offshoreCable": 98.5,
+    "offshoreCable": 100.0,
     "substation": 100,
     "switchingStation": 100,
     "undergroundTL": 100,
@@ -1011,7 +1017,7 @@ const FALLBACK = {
             "to": "NW#28",
             "size": 400,
             "layingPct": 100,
-            "burialPct": 98.0
+            "burialPct": 100.0
           },
           {
             "from": "NW#28",
@@ -1456,14 +1462,14 @@ const FALLBACK = {
     },
     {
       "name": "KESCO (Super)",
-      "done": 59,
+      "done": 64,
       "total": 64
     }
   ],
   "operation": {
-    "periodLabel": "Dec 2025 – 15 Nov 2026 (MTD)",
-    "totalKwh": 171490891,
-    "activeTurbines": 58,
+    "periodLabel": "Dec 2025 – 22 Nov 2026 (MTD)",
+    "totalKwh": 182766443,
+    "activeTurbines": 64,
     "lidarWind": {
       "hubHeight": 112,
       "source": "Measured from LiDAR during development @112m hub height (pre-construction wind resource baseline, typical-year cycle)",
@@ -1551,10 +1557,10 @@ const FALLBACK = {
       },
       {
         "label": "Nov-26",
-        "turbines": 58,
-        "kwh": 32156049,
-        "windMs": 5.85,
-        "note": "15 Nov 2026 (MTD)"
+        "turbines": 64,
+        "kwh": 43431601,
+        "windMs": 5.78,
+        "note": "22 Nov 2026 (MTD)"
       }
     ],
     "turbines": [
@@ -1571,7 +1577,7 @@ const FALLBACK = {
         "aug": 467674,
         "sep": 684747,
         "oct": 595257,
-        "nov": 604894
+        "nov": 778126
       },
       {
         "name": "NW#64",
@@ -1586,7 +1592,7 @@ const FALLBACK = {
         "aug": 467408,
         "sep": 653444,
         "oct": 561882,
-        "nov": 593511
+        "nov": 768040
       },
       {
         "name": "NW#62",
@@ -1601,7 +1607,7 @@ const FALLBACK = {
         "aug": 450999,
         "sep": 568532,
         "oct": 593057,
-        "nov": 569628
+        "nov": 741653
       },
       {
         "name": "NW#53",
@@ -1616,7 +1622,7 @@ const FALLBACK = {
         "aug": 419421,
         "sep": 636126,
         "oct": 541785,
-        "nov": 550400
+        "nov": 714012
       },
       {
         "name": "NW#61",
@@ -1631,7 +1637,7 @@ const FALLBACK = {
         "aug": 415336,
         "sep": 644230,
         "oct": 591124,
-        "nov": 549971
+        "nov": 587682
       },
       {
         "name": "NW#58",
@@ -1646,7 +1652,7 @@ const FALLBACK = {
         "aug": 395109,
         "sep": 682134,
         "oct": 1191393,
-        "nov": 567583
+        "nov": 744736
       },
       {
         "name": "NW#59",
@@ -1661,7 +1667,7 @@ const FALLBACK = {
         "aug": 413857,
         "sep": 694398,
         "oct": 1223523,
-        "nov": 517591
+        "nov": 693315
       },
       {
         "name": "NW#60",
@@ -1676,7 +1682,7 @@ const FALLBACK = {
         "aug": 65401,
         "sep": 262049,
         "oct": 513145,
-        "nov": 542128
+        "nov": 715576
       },
       {
         "name": "NW#63",
@@ -1691,7 +1697,7 @@ const FALLBACK = {
         "aug": 427392,
         "sep": 563227,
         "oct": 1108820,
-        "nov": 582120
+        "nov": 756449
       },
       {
         "name": "NW#56",
@@ -1706,7 +1712,7 @@ const FALLBACK = {
         "aug": 424737,
         "sep": 722519,
         "oct": 1224423,
-        "nov": 590205
+        "nov": 783371
       },
       {
         "name": "NW#1",
@@ -1721,7 +1727,7 @@ const FALLBACK = {
         "aug": 416340,
         "sep": 629383,
         "oct": 1140540,
-        "nov": 545048
+        "nov": 720829
       },
       {
         "name": "NW#47",
@@ -1736,7 +1742,7 @@ const FALLBACK = {
         "aug": 427070,
         "sep": 765557,
         "oct": 1270703,
-        "nov": 635894
+        "nov": 827624
       },
       {
         "name": "NW#46",
@@ -1751,7 +1757,7 @@ const FALLBACK = {
         "aug": 407117,
         "sep": 803670,
         "oct": 1301456,
-        "nov": 528901
+        "nov": 725989
       },
       {
         "name": "NW#48",
@@ -1766,7 +1772,7 @@ const FALLBACK = {
         "aug": 424488,
         "sep": 719724,
         "oct": 1250170,
-        "nov": 590383
+        "nov": 767084
       },
       {
         "name": "NW#31",
@@ -1781,7 +1787,7 @@ const FALLBACK = {
         "aug": 459065,
         "sep": 713967,
         "oct": 614296,
-        "nov": 607220
+        "nov": 783012
       },
       {
         "name": "NW#41",
@@ -1796,7 +1802,7 @@ const FALLBACK = {
         "aug": 338270,
         "sep": 238619,
         "oct": 477930,
-        "nov": 545775
+        "nov": 714653
       },
       {
         "name": "NW#57",
@@ -1811,7 +1817,7 @@ const FALLBACK = {
         "aug": 391313,
         "sep": 655954,
         "oct": 1189258,
-        "nov": 552545
+        "nov": 730926
       },
       {
         "name": "NW#29",
@@ -1826,7 +1832,7 @@ const FALLBACK = {
         "aug": 427083,
         "sep": 773050,
         "oct": 397374,
-        "nov": 396697
+        "nov": 570154
       },
       {
         "name": "NW#40",
@@ -1841,7 +1847,7 @@ const FALLBACK = {
         "aug": 404545,
         "sep": 717071,
         "oct": 576042,
-        "nov": 559113
+        "nov": 725339
       },
       {
         "name": "NW#52",
@@ -1856,7 +1862,7 @@ const FALLBACK = {
         "aug": 372053,
         "sep": 730554,
         "oct": 410466,
-        "nov": 546723
+        "nov": 716244
       },
       {
         "name": "NW#49",
@@ -1871,7 +1877,7 @@ const FALLBACK = {
         "aug": 385639,
         "sep": 745917,
         "oct": 1235821,
-        "nov": 580922
+        "nov": 731001
       },
       {
         "name": "NW#50",
@@ -1886,7 +1892,7 @@ const FALLBACK = {
         "aug": 426397,
         "sep": 297137,
         "oct": 530793,
-        "nov": 546545
+        "nov": 718240
       },
       {
         "name": "NW#32",
@@ -1901,7 +1907,7 @@ const FALLBACK = {
         "aug": 487789,
         "sep": 770401,
         "oct": 627445,
-        "nov": 333658
+        "nov": 511135
       },
       {
         "name": "NW#51",
@@ -1916,7 +1922,7 @@ const FALLBACK = {
         "aug": 372032,
         "sep": 703940,
         "oct": 559068,
-        "nov": 565721
+        "nov": 739134
       },
       {
         "name": "NW#42",
@@ -1931,7 +1937,7 @@ const FALLBACK = {
         "aug": 342881,
         "sep": 696774,
         "oct": 576845,
-        "nov": 479365
+        "nov": 647336
       },
       {
         "name": "NW#43",
@@ -1946,7 +1952,7 @@ const FALLBACK = {
         "aug": 342429,
         "sep": 707990,
         "oct": 384943,
-        "nov": 604666
+        "nov": 775125
       },
       {
         "name": "NW#55",
@@ -1961,7 +1967,7 @@ const FALLBACK = {
         "aug": 401334,
         "sep": 749495,
         "oct": 1226937,
-        "nov": 622932
+        "nov": 818155
       },
       {
         "name": "NW#23",
@@ -1976,7 +1982,7 @@ const FALLBACK = {
         "aug": 345978,
         "sep": 856287,
         "oct": 655088,
-        "nov": 636078
+        "nov": 824269
       },
       {
         "name": "NW#45",
@@ -1991,7 +1997,7 @@ const FALLBACK = {
         "aug": 389424,
         "sep": 836651,
         "oct": 1314744,
-        "nov": 639890
+        "nov": 840681
       },
       {
         "name": "NW#22",
@@ -2006,7 +2012,7 @@ const FALLBACK = {
         "aug": 396998,
         "sep": 821465,
         "oct": 633932,
-        "nov": 641186
+        "nov": 826900
       },
       {
         "name": "NW#36",
@@ -2021,7 +2027,7 @@ const FALLBACK = {
         "aug": 278191,
         "sep": 788201,
         "oct": 1292871,
-        "nov": 170989
+        "nov": 345177
       },
       {
         "name": "NW#13",
@@ -2036,7 +2042,7 @@ const FALLBACK = {
         "aug": 362093,
         "sep": 798572,
         "oct": 602069,
-        "nov": 270525
+        "nov": 452886
       },
       {
         "name": "NW#35",
@@ -2051,7 +2057,7 @@ const FALLBACK = {
         "aug": 270147,
         "sep": 822580,
         "oct": 1311560,
-        "nov": 626309
+        "nov": 814945
       },
       {
         "name": "NW#28",
@@ -2066,7 +2072,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 186653,
         "oct": 610022,
-        "nov": 589557
+        "nov": 764390
       },
       {
         "name": "NW#30",
@@ -2081,7 +2087,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 181514,
         "oct": 608840,
-        "nov": 606001
+        "nov": 782444
       },
       {
         "name": "NW#8",
@@ -2096,7 +2102,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 204345,
         "oct": 1295651,
-        "nov": 623175
+        "nov": 814770
       },
       {
         "name": "NW#11",
@@ -2111,7 +2117,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 176071,
         "oct": 1033006,
-        "nov": 654627
+        "nov": 846510
       },
       {
         "name": "NW#20",
@@ -2126,7 +2132,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 155692,
         "oct": 626363,
-        "nov": 638122
+        "nov": 807842
       },
       {
         "name": "NW#26",
@@ -2141,7 +2147,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 170975,
         "oct": 1273023,
-        "nov": 599516
+        "nov": 776483
       },
       {
         "name": "NW#16",
@@ -2156,7 +2162,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 100585,
         "oct": 1241511,
-        "nov": 595021
+        "nov": 780377
       },
       {
         "name": "NW#37",
@@ -2171,7 +2177,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 96201,
         "oct": 1232117,
-        "nov": 597097
+        "nov": 775691
       },
       {
         "name": "NW#5",
@@ -2186,7 +2192,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 92723,
         "oct": 1024230,
-        "nov": 587758
+        "nov": 791458
       },
       {
         "name": "NW#38",
@@ -2201,7 +2207,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 73883,
         "oct": 584407,
-        "nov": 581024
+        "nov": 756629
       },
       {
         "name": "NW#39",
@@ -2216,7 +2222,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 70066,
         "oct": 602989,
-        "nov": 577657
+        "nov": 751627
       },
       {
         "name": "NW#19",
@@ -2231,7 +2237,7 @@ const FALLBACK = {
         "aug": null,
         "sep": 63084,
         "oct": 651158,
-        "nov": 607286
+        "nov": 785703
       },
       {
         "name": "NW#2",
@@ -2246,7 +2252,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 752658,
-        "nov": 671970
+        "nov": 876397
       },
       {
         "name": "NW#3",
@@ -2261,7 +2267,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 428866,
-        "nov": 661599
+        "nov": 866368
       },
       {
         "name": "NW#4",
@@ -2276,7 +2282,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 432161,
-        "nov": 656101
+        "nov": 859689
       },
       {
         "name": "NW#9",
@@ -2291,7 +2297,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 396706,
-        "nov": 610175
+        "nov": 794088
       },
       {
         "name": "NW#7",
@@ -2306,7 +2312,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 375719,
-        "nov": 626521
+        "nov": 821277
       },
       {
         "name": "NW#10",
@@ -2321,7 +2327,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 48377,
-        "nov": 638685
+        "nov": 830808
       },
       {
         "name": "NW#17",
@@ -2336,7 +2342,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": 36609,
-        "nov": 594633
+        "nov": 779896
       },
       {
         "name": "NW#18",
@@ -2351,7 +2357,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": null,
-        "nov": 577461
+        "nov": 755380
       },
       {
         "name": "NW#27",
@@ -2366,7 +2372,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": null,
-        "nov": 566017
+        "nov": 744584
       },
       {
         "name": "NW#15",
@@ -2381,7 +2387,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": null,
-        "nov": 575283
+        "nov": 746347
       },
       {
         "name": "NW#6",
@@ -2396,7 +2402,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": null,
-        "nov": 127010
+        "nov": 332845
       },
       {
         "name": "NW#33",
@@ -2411,7 +2417,7 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": null,
-        "nov": 588858
+        "nov": 791757
       },
       {
         "name": "NW#44",
@@ -2426,7 +2432,97 @@ const FALLBACK = {
         "aug": null,
         "sep": null,
         "oct": null,
-        "nov": 109779
+        "nov": 317001
+      },
+      {
+        "name": "NW#14",
+        "dec": null,
+        "jan": null,
+        "feb": null,
+        "mar": null,
+        "apr": null,
+        "may": null,
+        "jun": null,
+        "jul": null,
+        "aug": null,
+        "sep": null,
+        "oct": null,
+        "nov": 175448
+      },
+      {
+        "name": "NW#24",
+        "dec": null,
+        "jan": null,
+        "feb": null,
+        "mar": null,
+        "apr": null,
+        "may": null,
+        "jun": null,
+        "jul": null,
+        "aug": null,
+        "sep": null,
+        "oct": null,
+        "nov": 175108
+      },
+      {
+        "name": "NW#25",
+        "dec": null,
+        "jan": null,
+        "feb": null,
+        "mar": null,
+        "apr": null,
+        "may": null,
+        "jun": null,
+        "jul": null,
+        "aug": null,
+        "sep": null,
+        "oct": null,
+        "nov": 166835
+      },
+      {
+        "name": "NW#34",
+        "dec": null,
+        "jan": null,
+        "feb": null,
+        "mar": null,
+        "apr": null,
+        "may": null,
+        "jun": null,
+        "jul": null,
+        "aug": null,
+        "sep": null,
+        "oct": null,
+        "nov": 161478
+      },
+      {
+        "name": "NW#21",
+        "dec": null,
+        "jan": null,
+        "feb": null,
+        "mar": null,
+        "apr": null,
+        "may": null,
+        "jun": null,
+        "jul": null,
+        "aug": null,
+        "sep": null,
+        "oct": null,
+        "nov": 107707
+      },
+      {
+        "name": "NW#12",
+        "dec": null,
+        "jan": null,
+        "feb": null,
+        "mar": null,
+        "apr": null,
+        "may": null,
+        "jun": null,
+        "jul": null,
+        "aug": null,
+        "sep": null,
+        "oct": null,
+        "nov": 84866
       }
     ]
   }
